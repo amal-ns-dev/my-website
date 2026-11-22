@@ -10,7 +10,8 @@ This project presents a developer portfolio in a desktop-style workspace layout 
 - tabbed content sections
 - responsive mobile navigation
 - a dark theme with terminal-like styling
-- sections for home, about, contact, and experience
+- sections for home, about, contact, experience, and projects
+- project cards populated from a JavaScript data file
 
 ## Project Structure
 

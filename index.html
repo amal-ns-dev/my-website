@@ -51,11 +51,14 @@
                 <div class="tree-file" data-tab="about" onclick="switchTab('about')">
                     <i class="fa-solid fa-code file-icon json-icon"></i> about.json
                 </div>
-                <div class="tree-file" data-tab="contact" onclick="switchTab('contact')">
-                    <i class="fa-brands fa-js file-icon js-icon"></i> contact.js
-                </div>
                 <div class="tree-file" data-tab="experience" onclick="switchTab('experience')">
                     <i class="fa-brands fa-js file-icon js-icon"></i> experience.js
+                </div>
+                <div class="tree-file" data-tab="projects" onclick="switchTab('projects')">
+                    <i class="fa-brands fa-js file-icon js-icon"></i> projects.js
+                </div>
+                <div class="tree-file" data-tab="contact" onclick="switchTab('contact')">
+                    <i class="fa-brands fa-js file-icon js-icon"></i> contact.js
                 </div>
             </nav>
         </aside>
@@ -71,11 +74,14 @@
                 <button class="editor-tab" data-tab="about" onclick="switchTab('about')">
                     <i class="fa-solid fa-code file-icon json-icon"></i> about.json
                 </button>
-                <button class="editor-tab" data-tab="contact" onclick="switchTab('contact')">
-                    <i class="fa-brands fa-js file-icon js-icon"></i> contact.js
-                </button>
                 <button class="editor-tab" data-tab="experience" onclick="switchTab('experience')">
                     <i class="fa-brands fa-js file-icon js-icon"></i> experience.js
+                </button>
+                <button class="editor-tab" data-tab="projects" onclick="switchTab('projects')">
+                    <i class="fa-brands fa-js file-icon js-icon"></i> projects.js
+                </button>
+                <button class="editor-tab" data-tab="contact" onclick="switchTab('contact')">
+                    <i class="fa-brands fa-js file-icon js-icon"></i> contact.js
                 </button>
             </div>
 
@@ -225,6 +231,35 @@
                                     data handling.
                                 </li>
                             </ul>
+                        </div>
+                    </div>
+                    ];
+                </div>
+            </div>
+
+            <!-- Projects -->
+            <div class="editor-content" id="content-projects">
+                <div class="code-block projects-list" id="projects-list">
+                    <span class="code-keyword">const</span>
+                    <span class="code-variable code-variable-white">projects</span> = [
+                    <div class="ps-3 ps-md-4 mt-2">
+                        <div>
+                            {<br>
+                            <div class="ps-3 ps-md-4">
+                                <div><span class="code-variable">title</span>: <span class="code-string">"subscription-tracker"</span>,</div>
+                                <div><span class="code-variable">description</span>: <span class="code-string">"A RESTful API used to manage and track a user's subscriptions and send reminder emails to renew the subscription."</span>,</div>
+                                <div><span class="code-variable">techStack</span>: [<span class="code-string">"Node.js"</span>, <span class="code-string">"MongoDB"</span>, <span class="code-string">"Express"</span>, <span class="code-string">"JWT Authentication"</span>]</div>
+                            </div>
+                            },
+                        </div>
+                        <div class="mt-3">
+                            {<br>
+                            <div class="ps-3 ps-md-4">
+                                <div><span class="code-variable">title</span>: <span class="code-string">"task-tracker"</span>,</div>
+                                <div><span class="code-variable">description</span>: <span class="code-string">"A RESTful API used to manage tasks for a user."</span>,</div>
+                                <div><span class="code-variable">techStack</span>: [<span class="code-string">"Python"</span>, <span class="code-string">"FastAPI"</span>, <span class="code-string">"MySQL/SQL Alchemy"</span>, <span class="code-string">"JWT Authentication"</span>]</div>
+                            </div>
+                            },
                         </div>
                     </div>
                     ];
