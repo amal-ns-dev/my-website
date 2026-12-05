@@ -1,6 +1,5 @@
 const paths = {
     home: 'portfolio > src > home.js',
-    about: 'portfolio > src > about.json',
     contact: 'portfolio > src > contact.js',
     experience: 'portfolio > src > experience.js',
     projects: 'portfolio > src > projects.js'
